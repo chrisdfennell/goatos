@@ -1,14 +1,14 @@
 # GoatOS - Farm Management System
 
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-5.x-092E20?logo=django&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-Charts-FF6384?logo=chartdotjs&logoColor=white)
-![Google Maps](https://img.shields.io/badge/Google%20Maps-API-4285F4?logo=googlemaps&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
-![Docker Hub](https://img.shields.io/docker/pulls/fennch/goatos?label=Docker%20Pulls&logo=docker)
+[![The project in numbers](https://chrisdfennell.github.io/img/badges/repo/goatos.svg)](https://github.com/chrisdfennell/goatos)
+
+![Python](https://chrisdfennell.github.io/img/badges/made/python-3-11.svg)
+![Django](https://chrisdfennell.github.io/img/badges/made/django-5-x.svg)
+![Docker](https://chrisdfennell.github.io/img/badges/made/docker-ready.svg)
+![Bootstrap](https://chrisdfennell.github.io/img/badges/made/bootstrap-5.svg)
+![SQLite](https://chrisdfennell.github.io/img/badges/made/sqlite-database.svg)
+![Chart.js](https://chrisdfennell.github.io/img/badges/made/chart-js-charts.svg)
+![Google Maps](https://chrisdfennell.github.io/img/badges/made/google-maps-api.svg)
 
 GoatOS is an open-source farm management platform designed for goat herds. Optimized for barn use with a mobile-friendly **Dark Mode**, it tracks animal health, pedigrees, weight, milk production, breeding, and finances. Features include medical records with dosage calculators, a sales ledger, satellite grazing maps with advanced tools, real-time weather, a full-featured CRM, and an integrated **Care Guide** with 26 educational articles. Built on **Python/Django** with a production-ready **nginx + gunicorn** Docker setup, GoatOS provides a secure, all-in-one dashboard for modern herd management.
 
